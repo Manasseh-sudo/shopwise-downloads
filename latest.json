@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloadUrl": "https://github.com/Manasseh-sudo/shopwise-downloads/releases/latest/download/Shopwise.apk",
-  "releaseNotes": "Track shop expenses and see gross and net profit/loss for today and this week."
+  "releaseNotes": "Password reset now returns to Shopwise on Cloudflare and confirms the new password."
 }
